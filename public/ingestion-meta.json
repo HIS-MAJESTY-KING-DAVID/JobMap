@@ -1,69 +1,69 @@
 {
-  "generatedAt": "2026-12-13T04:36:31.531Z",
-  "jobs": 5892,
+  "generatedAt": "2026-12-13T21:51:51.656Z",
+  "jobs": 5822,
   "sources": [
     {
       "id": "fne-cameroon",
       "label": "FNE — Fonds National de l'Emploi",
       "status": "ok",
       "fetched": 12,
-      "durationMs": 46429
+      "durationMs": 46122
     },
     {
       "id": "greenhouse-stripe",
       "label": "Stripe via Greenhouse",
       "status": "ok",
-      "fetched": 732,
-      "durationMs": 567
+      "fetched": 730,
+      "durationMs": 693
     },
     {
       "id": "reliefweb-cameroon-rss",
       "label": "ReliefWeb jobs — Cameroon (RSS)",
       "status": "ok",
       "fetched": 4,
-      "durationMs": 480
+      "durationMs": 2496
     },
     {
       "id": "weworkremotely-global-rss",
       "label": "We Work Remotely RSS — Global",
       "status": "ok",
       "fetched": 100,
-      "durationMs": 157
+      "durationMs": 169
     },
     {
       "id": "jobicy-api",
       "label": "Jobicy Remote Jobs API",
       "status": "ok",
       "fetched": 100,
-      "durationMs": 311
+      "durationMs": 400
     },
     {
       "id": "remotive-api",
       "label": "Remotive Remote Jobs API",
       "status": "ok",
       "fetched": 12,
-      "durationMs": 115
+      "durationMs": 104
     },
     {
       "id": "remoteok-api",
       "label": "Remote OK public API",
       "status": "ok",
       "fetched": 100,
-      "durationMs": 553
+      "durationMs": 614
     },
     {
       "id": "hackernews-jobs",
       "label": "Hacker News Jobs",
       "status": "ok",
       "fetched": 20,
-      "durationMs": 416
+      "durationMs": 3315
     },
     {
       "id": "ashby-preply",
       "label": "Preply Careers (Ashby ATS)",
       "status": "ok",
       "fetched": 117,
-      "durationMs": 138
+      "durationMs": 180
     }
   ]
 }
